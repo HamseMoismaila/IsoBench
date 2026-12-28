@@ -23,7 +23,7 @@ Existing evaluations of multi-agent verification face two methodological confoun
 
 IsoBench resolves both confounds by evaluating four controlled multi-agent architectures ($B_0, B_1, B_2, B_3$) over a synthetically constructed, parametrically blinded **Counterfactual Dataset ($N = 75$)** under deterministic two-hop bridge-entity error injection.
 
-> **Read the accompanying technical article:** [ARTICLE.md](ARTICLE.md)
+> **Read the accompanying preprint & technical article:** [IsoBench_Preprint_2026.pdf](IsoBench_Preprint_2026.pdf) | [ARTICLE.md](ARTICLE.md)
 
 ---
 
