@@ -6,7 +6,7 @@
   [![Ollama](https://img.shields.io/badge/Ollama-Llama%203.1-black.svg)](https://ollama.com/)
   [![Anthropic](https://img.shields.io/badge/Anthropic-Claude%203.5%20Sonnet-d97757.svg)](https://www.anthropic.com/)
   [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727761.svg)](https://doi.org/10.5281/zenodo.25727761)
+  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727760.svg)](https://doi.org/10.5281/zenodo.25727760)
   [![Status](https://img.shields.io/badge/Status-Research%20Benchmark-blue.svg)]()
 </div>
 
@@ -24,7 +24,7 @@ Existing evaluations of multi-agent verification face two methodological confoun
 
 IsoBench resolves both confounds by evaluating four controlled multi-agent architectures ($B_0, B_1, B_2, B_3$) over a synthetically constructed, parametrically blinded **Counterfactual Dataset ($N = 75$)** under deterministic two-hop bridge-entity error injection.
 
-> **Read the accompanying preprint & technical article:** [Zenodo Preprint (DOI: 10.5281/zenodo.25727761)](https://doi.org/10.5281/zenodo.25727761) | [IsoBench_Preprint_2026.pdf](IsoBench_Preprint_2026.pdf) | [ARTICLE.md](ARTICLE.md)
+> **Read the accompanying preprint & technical article:** [Zenodo Preprint (DOI: 10.5281/zenodo.25727760)](https://doi.org/10.5281/zenodo.25727760) | [IsoBench_Preprint_2026.pdf](IsoBench_Preprint_2026.pdf) | [ARTICLE.md](ARTICLE.md)
 
 ---
 
