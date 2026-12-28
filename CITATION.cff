@@ -7,6 +7,7 @@ authors:
     given-names: "Hamse Mohamed"
     affiliation: "Nilai University"
 year: 2026
+doi: "10.5281/zenodo.25727761"
 license: MIT
 repository-code: "https://github.com/HamseMoismaila/IsoBench"
 keywords:
